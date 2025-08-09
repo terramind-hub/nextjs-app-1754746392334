@@ -1,0 +1,26 @@
+{
+  "workouts": [
+    {
+      "id": "sample-1",
+      "name": "Morning Strength Training",
+      "type": "strength",
+      "date": "2024-01-15T08:00:00Z",
+      "duration": 3600,
+      "exercises": [
+        {
+          "id": "ex-1",
+          "name": "Bench Press",
+          "type": "strength",
+          "category": "chest",
+          "sets": [
+            {"reps": 10, "weight": 135, "completed": true},
+            {"reps": 8, "weight": 155, "completed": true},
+            {"reps": 6, "weight": 175, "completed": true}
+          ]
+        }
+      ],
+      "calories": 350,
+      "notes": "Great workout, felt strong today!"
+    }
+  ]
+}

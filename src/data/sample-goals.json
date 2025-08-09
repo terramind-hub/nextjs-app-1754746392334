@@ -1,0 +1,16 @@
+{
+  "goals": [
+    {
+      "id": "goal-1",
+      "title": "Lose 10 pounds",
+      "type": "weight_loss",
+      "category": "body_composition",
+      "target": 10,
+      "current": 3,
+      "unit": "lbs",
+      "deadline": "2024-06-01T00:00:00Z",
+      "priority": "high",
+      "status": "active"
+    }
+  ]
+}
